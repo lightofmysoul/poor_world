@@ -90,7 +90,7 @@ the like stay right in every version, and the walk cannot fail halfway.
 
 ## Building
 
-Needs a C23 compiler, Meson 1.4 and [poor_base](https://github.com/rustedsword/poor_base), either installed or from
+Needs a C23 compiler, Meson 1.4 and [poor_base](https://github.com/lightofmysoul/poor_base), either installed or from
 the submodule.
 
     $ git submodule update --init
